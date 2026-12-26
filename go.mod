@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/j1939
+module github.com/ThingsPanel/thingspanel-plugin-j1939
 
 go 1.22
 
